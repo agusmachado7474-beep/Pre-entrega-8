@@ -2,7 +2,7 @@
 import uuid
 
 from django.db import models
-from models import Post
+
 
 def generar_codigo():
     return uuid.uuid4().hex
@@ -23,5 +23,3 @@ class Post(models.Model):
 
     def __str__(self):
         return f"Post {self.titulo} de {self.autor}"
-
-Post.objects.all()
