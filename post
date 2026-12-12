@@ -1,0 +1,6 @@
+Post.objects.create(
+    titulo="Mi primer post",
+    autor="Agustín",
+    contenido="Estoy aprendiendo Django",
+    publicado=True
+)
