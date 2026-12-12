@@ -3,4 +3,4 @@ Post.objects.create(
     autor="Agustín",
     contenido="Estoy aprendiendo Django",
     publicado=True
-)
+) 
